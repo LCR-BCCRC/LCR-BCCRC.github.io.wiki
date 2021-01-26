@@ -1,6 +1,7 @@
-# Steidl/Scott bioinformatics meetings occur biweekly on Mondays.
+Steidl/Scott bioinformatics meetings occur biweekly on Mondays. 
 
 Meetings will rotate between different meeting topics, including but not limited to:
+
 * Knowledge Translation (share something new you've learned recently with the rest of the team)
 * Project Update (present results from a project you're working on that you'd like feedback on)
 * Journal Club (review a recent paper in the field you found interesting)
@@ -12,5 +13,5 @@ Meetings will rotate between different meeting topics, including but not limited
 | ------------- |---------------------------| --------------|
 | 2021-01-25    | discuss meeting style     | Stacy, all    |
 | 2021-02-08    | Immunology Q&A            | Tomo          |
-| 2021-02-22.   | TBD                       | TBD           |
+| 2021-02-22    | TBD                       | TBD           |
 
