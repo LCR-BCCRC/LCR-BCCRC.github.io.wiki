@@ -12,6 +12,6 @@ Meetings will rotate between different meeting topics, including but not limited
 | Meeting Date  | Meeting topic             | Main speaker  |
 | ------------- |---------------------------| --------------|
 | 2021-01-25    | discuss meeting style     | Stacy, all    |
-| 2021-02-08    | Immunology Q&A            | Tomo          |
+| 2021-02-08    | [Immunology Q&A](https://github.com/LCR-BCCRC/LCR-BCCRC.github.io/wiki/Immunogy-Q&A-session-with-Tomo)            | Tomo          |
 | 2021-02-22    | TBD                       | TBD           |
 
