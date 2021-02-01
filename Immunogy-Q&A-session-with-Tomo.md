@@ -8,6 +8,7 @@
 
 ### Helena
 1. In single-cell FL samples we see patient specific malignant B-cells and normal B-cells, which are present in all samples/patients. Why is the malignant B-cell sample specific but not the normal B-cells?
+2. in cHL, does the proportion of different cell types correlated with the stage of the disease?
 
 ### Yifan
 1. 
