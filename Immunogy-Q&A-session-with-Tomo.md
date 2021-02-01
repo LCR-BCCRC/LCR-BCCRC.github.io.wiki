@@ -9,8 +9,10 @@
 ### Helena
 1. 
 
-### Stacy
-1. 
-
 ### Yifan
 1. 
+
+### Stacy
+1. Why are CD4 cells considered "more important" than CD8 cells in Hodgkin Lymphoma?
+2. What is the role of plasmacytoid dendritic cells (pDCs) in HL and are they the same as DCs?
+3. 
