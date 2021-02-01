@@ -7,7 +7,7 @@
 1. 
 
 ### Helena
-1. 
+1. In single-cell FL samples we see patient specific malignant B-cells and normal B-cells, which are present in all samples/patients. Why is the malignant B-cell sample specific but not the normal B-cells?
 
 ### Yifan
 1. 
