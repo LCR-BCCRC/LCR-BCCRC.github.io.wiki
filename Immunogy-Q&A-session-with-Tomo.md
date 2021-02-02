@@ -4,7 +4,9 @@
 1. 
 
 ### Gerben
-1. How do LAG3+ and FOXP3+ Tregs differ in terms of functionality and origin? 
+1. How do LAG3+ and FOXP3+ Tregs differ in terms of functionality and origin?
+2. According to you, what are the most promising therapeutic targets in the ME of cHL or other types of HL? Since these targets are (presumably) not tumor-specific, are side effects a major concern?
+  
 ### Helena
 1. In single-cell FL samples we see patient specific malignant B-cells and normal B-cells, which are present in all samples/patients. Why is the malignant B-cell sample specific but not the normal B-cells?
 2. in cHL, does the proportion of different cell types correlated with the stage of the disease?
