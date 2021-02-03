@@ -12,7 +12,7 @@
 2. in cHL, does the proportion of different cell types correlated with the stage of the disease?
 
 ### Yifan
-1. 
+1. Are the coexpression patterns of the cluster of differential(CD) antigens important in influencing the proportion of TME? When two or more CD antigens are present on the same cell type, are there any interactions between them? 
 
 ### Stacy
 1. Why are CD4 cells considered "more important" than CD8 cells in Hodgkin Lymphoma?
