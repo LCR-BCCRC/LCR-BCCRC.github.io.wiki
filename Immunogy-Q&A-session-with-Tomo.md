@@ -1,8 +1,5 @@
 ## Questions from the bioinformatics team
 
-### Brett
-1. 
-
 ### Gerben
 1. How do LAG3+ and FOXP3+ Tregs differ in terms of functionality and origin?
 2. According to you, what are the most promising therapeutic targets in the ME of cHL or other types of HL? Since these targets are (presumably) not tumor-specific, are side effects a major concern?
@@ -18,3 +15,4 @@
 1. Why are CD4 cells considered "more important" than CD8 cells in Hodgkin Lymphoma?
 2. What is the role of plasmacytoid dendritic cells (pDCs) in HL and are they the same as DCs?
 3. What is the most likely evolutionary path that caused HRS cells to lose their B-cell identity?
+
