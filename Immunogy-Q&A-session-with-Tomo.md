@@ -18,3 +18,4 @@
 2. What is the role of plasmacytoid dendritic cells (pDCs) in HL and are they the same as DCs?
 3. What is the most likely evolutionary path that caused HRS cells to lose their B-cell identity?
 
+[Tomo's answers](https://github.com/LCR-BCCRC/LCR-BCCRC.github.io/blob/master/_data/Immunology%20Question%202021%20Feb%208.pdf)
